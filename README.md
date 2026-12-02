@@ -1,5 +1,8 @@
 # Employee Management System
 
+🔗 **Live demo:** https://ems-saksham.onrender.com, read-only login `demo` / `demo123`
+*(Hosted on a free plan: the first visit after a period of inactivity can take about 1 minute to wake up.)*
+
 A full-stack web application for managing employees and departments, built with **Java 17, Spring Boot, Spring Data JPA (Hibernate) and MySQL**. The frontend uses **HTML5, CSS3, Bootstrap 5 and JavaScript** and calls the backend's REST API.
 
 ---

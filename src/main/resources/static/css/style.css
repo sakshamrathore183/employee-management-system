@@ -1,0 +1,194 @@
+/* ============================================================
+   Employee Management System - custom styles (on top of Bootstrap 5)
+   ============================================================ */
+
+:root {
+    --ems-primary: #2f4bd8;
+    --ems-primary-dark: #2238a8;
+    --ems-bg: #f4f6fb;
+    --ems-text-muted: #6b7280;
+}
+
+body {
+    background-color: var(--ems-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-ems {
+    background: linear-gradient(90deg, var(--ems-primary-dark), var(--ems-primary));
+}
+
+.navbar-ems .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.navbar-ems .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    border-radius: 0.375rem;
+    padding: 0.4rem 0.9rem !important;
+}
+
+.navbar-ems .nav-link:hover,
+.navbar-ems .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Page header ---------- */
+.page-title {
+    font-weight: 700;
+    margin-bottom: 0.15rem;
+}
+
+.page-subtitle {
+    color: var(--ems-text-muted);
+    margin-bottom: 0;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.stat-card .stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.stat-card .stat-value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stat-card .stat-label {
+    color: var(--ems-text-muted);
+    font-size: 0.9rem;
+}
+
+.icon-blue   { background-color: #e6ebff; color: var(--ems-primary); }
+.icon-green  { background-color: #e3f7ec; color: #198754; }
+.icon-red    { background-color: #fde8e8; color: #dc3545; }
+.icon-purple { background-color: #efe7fd; color: #6f42c1; }
+
+/* ---------- Department bars on the dashboard ---------- */
+.dept-bar-row + .dept-bar-row {
+    margin-top: 1rem;
+}
+
+.dept-bar-row .progress {
+    height: 10px;
+    border-radius: 5px;
+}
+
+.dept-bar-row .progress-bar {
+    background-color: var(--ems-primary);
+}
+
+/* ---------- Tables ---------- */
+.table thead th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--ems-text-muted);
+    background-color: #f9fafb;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.employee-name {
+    font-weight: 600;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #e6ebff;
+    color: var(--ems-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.btn-icon {
+    padding: 0.25rem 0.5rem;
+}
+
+.empty-state {
+    color: var(--ems-text-muted);
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+.empty-state i {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+    background-color: var(--ems-primary);
+    border-color: var(--ems-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--ems-primary-dark);
+    border-color: var(--ems-primary-dark);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    color: var(--ems-text-muted);
+    font-size: 0.85rem;
+}
+
+/* ---------- Toast container ---------- */
+.toast-container {
+    z-index: 1100;
+}
+
+/* ---------- Login page ---------- */
+.login-page main {
+    background: radial-gradient(circle at top, #e6ebff 0%, var(--ems-bg) 60%);
+}
+
+.login-wrapper {
+    max-width: 420px;
+}
+
+.login-logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, var(--ems-primary-dark), var(--ems-primary));
+    color: #fff;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

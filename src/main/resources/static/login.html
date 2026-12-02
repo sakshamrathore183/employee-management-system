@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in | Employee Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="login-page">
+
+<main class="d-flex align-items-center justify-content-center py-5 px-3">
+    <div class="login-wrapper w-100">
+        <div class="text-center mb-4">
+            <div class="login-logo mx-auto mb-3"><i class="bi bi-people-fill"></i></div>
+            <h1 class="h4 fw-bold mb-1">Employee Management System</h1>
+            <p class="text-muted mb-0">Sign in to continue</p>
+        </div>
+
+        <div class="card">
+            <div class="card-body p-4">
+                <div class="alert alert-danger d-none" id="errorAlert">
+                    <i class="bi bi-exclamation-triangle-fill me-1"></i>Invalid username or password.
+                </div>
+                <div class="alert alert-success d-none" id="logoutAlert">
+                    <i class="bi bi-check-circle-fill me-1"></i>You have been signed out.
+                </div>
+                <div class="alert alert-warning d-none" id="expiredAlert">
+                    <i class="bi bi-clock-history me-1"></i>Your session expired. Please sign in again.
+                </div>
+
+                <!-- Spring Security processes POST /login (fields must be named username and password) -->
+                <form method="post" action="/login" id="loginForm">
+                    <input type="hidden" id="csrfInput" name="_csrf" value="">
+                    <div class="mb-3">
+                        <label class="form-label" for="username">Username</label>
+                        <input type="text" class="form-control" id="username" name="username"
+                               autocomplete="username" required autofocus>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label" for="password">Password</label>
+                        <div class="input-group">
+                            <input type="password" class="form-control" id="password" name="password"
+                                   autocomplete="current-password" required>
+                            <button class="btn btn-outline-secondary" type="button" id="togglePassword"
+                                    aria-label="Show password"><i class="bi bi-eye"></i></button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100" id="signInBtn" disabled>
+                        <i class="bi bi-box-arrow-in-right me-1"></i>Sign in
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Read-only demo account, filled in from GET /api/auth/demo-account -->
+        <div class="card mt-3 d-none" id="demoCard">
+            <div class="card-body p-3 d-flex align-items-center justify-content-between gap-3">
+                <div class="small">
+                    <div class="fw-semibold"><i class="bi bi-eye me-1"></i>Just looking around?</div>
+                    <div class="text-muted">Read-only demo: <code id="demoUsername"></code> / <code id="demoPassword"></code></div>
+                </div>
+                <button type="button" class="btn btn-sm btn-outline-primary text-nowrap" id="useDemoBtn">Use demo</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer text-center py-3">
+    Employee Management System &middot; Spring Boot &amp; MySQL
+</footer>
+
+<script src="js/login.js"></script>
+</body>
+</html>
